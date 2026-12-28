@@ -1,0 +1,62 @@
+{
+  "activity": {
+    "title": "Activity",
+    "badge": "• 87%",
+    "value": "2.780",
+    "unit": "Cal",
+    "sub": "You improved overall rally endurance",
+    "description": "Total estimated energy expenditure tracked across warm-ups, structured footwork intervals, and live badminton matches.",
+    "stats": [
+      { "label": "Footwork", "value": "127", "unit": "Cal" },
+      { "label": "Rallies", "value": "386", "unit": "Cal" },
+      { "label": "Drills", "value": "249", "unit": "Cal" }
+    ],
+    "path": "M0 70 C35 60, 55 30, 88 46 C120 60, 145 52, 180 32 C215 12, 245 48, 275 34 C295 24, 308 18, 320 20",
+    "dots": [[88, 46], [180, 32], [275, 34]],
+    "tips": [
+      "Keep rally intensity steady across sets with 45-second breath resets.",
+      "Pair two cardio drill days with one mobility & recovery session.",
+      "Log match length locally to watch weekly stamina trends climb."
+    ]
+  },
+  "smash": {
+    "title": "Smash Speed",
+    "badge": "• 92%",
+    "value": "312",
+    "unit": "km/h",
+    "sub": "Consistent overhead jump-smash velocity",
+    "description": "Monitor wrist pronation timing, contact height, and shuttle release velocity across jump smashes, half-smashes, and flat net kills.",
+    "stats": [
+      { "label": "Avg Hit", "value": "248", "unit": "km/h" },
+      { "label": "Net Kill", "value": "184", "unit": "km/h" },
+      { "label": "Peak", "value": "342", "unit": "km/h" }
+    ],
+    "path": "M0 64 C30 58, 60 22, 92 40 C124 58, 152 16, 184 26 C216 36, 248 20, 278 30 C298 36, 310 24, 320 22",
+    "dots": [[92, 40], [184, 26], [278, 30]],
+    "tips": [
+      "Prioritize steep downward angle over raw swing strength.",
+      "Relax grip until the final millisecond before shuttle impact.",
+      "Rotate string tension lower by 1–2 lbs if shoulder feels tight."
+    ]
+  },
+  "distance": {
+    "title": "Court Move",
+    "badge": "• 94%",
+    "value": "6.8",
+    "unit": "km",
+    "sub": "New weekly multi-match court coverage",
+    "description": "Cumulative movement across all six corners of the badminton court, highlighting recovery efficiency back to base position.",
+    "stats": [
+      { "label": "Warmup", "value": "1.2", "unit": "km" },
+      { "label": "Singles", "value": "3.8", "unit": "km" },
+      { "label": "Doubles", "value": "1.8", "unit": "km" }
+    ],
+    "path": "M0 76 C40 68, 70 46, 102 38 C134 30, 156 54, 188 30 C220 8, 250 28, 282 18 C300 12, 312 16, 320 14",
+    "dots": [[102, 38], [188, 30], [282, 18]],
+    "tips": [
+      "Use a sharp split-step right as your opponent contacts the shuttle.",
+      "Lead deep forecourt lunges heel-first to protect knee joints.",
+      "Check non-marking rubber grip dust before each game."
+    ]
+  }
+}

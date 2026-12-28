@@ -1,0 +1,56 @@
+[
+  {
+    "id": "review-1",
+    "index": "1/20",
+    "quote": "“The rally tracker keeps my footwork sharp, and the doubles crew pushes me to keep improving. It’s the perfect mix of fun and badminton”",
+    "rating": "4.8",
+    "author": "Benedeta Chan",
+    "role": "Club Doubles Player in China",
+    "program": "Chemistry Doubles Partner"
+  },
+  {
+    "id": "review-2",
+    "index": "2/20",
+    "quote": "“Booking court time takes seconds and the coaches tailor every multi-shuttle drill to your wrist speed, net touch, and stamina.”",
+    "rating": "4.9",
+    "author": "Marcus Lindholm",
+    "role": "Amateur Singles Player in Sweden",
+    "program": "Single Session — Private Coaching"
+  },
+  {
+    "id": "review-3",
+    "index": "3/20",
+    "quote": "“Weekend community tournaments turned casual rallies into the highlight of my week. Crisp courts, fair brackets, awesome energy.”",
+    "rating": "4.8",
+    "author": "Rina Kusuma",
+    "role": "Badminton Member in Jakarta",
+    "program": "Badminton x Game Day"
+  },
+  {
+    "id": "review-4",
+    "index": "4/20",
+    "quote": "“After one session with Daniel, dropping from 27 to 25 lbs transformed my clear depth and saved my forearm on long three-set matches.”",
+    "rating": "4.9",
+    "author": "Tomas Herrera",
+    "role": "League Player in Madrid",
+    "program": "Pro Coach Meet & Greet"
+  },
+  {
+    "id": "review-5",
+    "index": "5/20",
+    "quote": "“The Net Drop Control Lab completely changed how calmly I handle tight forecourt exchanges under tournament pressure.”",
+    "rating": "4.7",
+    "author": "Aisha Rahman",
+    "role": "University Team Captain in KL",
+    "program": "Net Drop Control Lab"
+  },
+  {
+    "id": "review-6",
+    "index": "6/20",
+    "quote": "“Love that the court shoes, feather shuttles, and training schedules live in one cohesive club experience without clutter.”",
+    "rating": "5.0",
+    "author": "Kenji Takahashi",
+    "role": "Weekend Regular in Osaka",
+    "program": "All-Access Sport Package"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "GRANGER — Sportainment Platform",
+  "description": "Premium badminton training, coaching, performance tracking, and community events platform built without a database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

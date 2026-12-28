@@ -1,0 +1,50 @@
+[
+  {
+    "id": "eating-after-game",
+    "title": "Eating After the Game",
+    "category": "Recovery",
+    "readTime": "4 min read",
+    "summary": "Balanced post-match meals pairing fast carbs, lean protein, and electrolytes to refill glycogen within 45 minutes of leaving the court.",
+    "details": [
+      "0–20 min: 500ml water with sodium/potassium electrolytes.",
+      "30–45 min: Rice bowl, grilled chicken or tofu, and leafy greens.",
+      "Evening: Gentle calf, hip-flexor, and forearm stretching for 8 minutes."
+    ]
+  },
+  {
+    "id": "string-tension-guide",
+    "title": "Racket String Tension Guide",
+    "category": "Equipment",
+    "readTime": "5 min read",
+    "summary": "Find the ideal tension between 22 lbs (effortless power & larger sweet spot) and 30 lbs (razor control for advanced hitters).",
+    "details": [
+      "21–23 lbs: Beginner players seeking easier baseline clears.",
+      "24–26 lbs: Club & intermediate players balancing power and feel.",
+      "27–30 lbs: Competitive tournament players demanding crisp repulsion."
+    ]
+  },
+  {
+    "id": "shuttle-speed-chart",
+    "title": "Feather Shuttle Speed Selection",
+    "category": "Guide",
+    "readTime": "3 min read",
+    "summary": "Match shuttle speeds 76, 77, and 78 to your hall’s temperature, humidity, and elevation for true tournament flight arcs.",
+    "details": [
+      "Speed 76: Warm tropical gyms or higher altitudes.",
+      "Speed 77: Standard indoor arenas (20°C – 26°C).",
+      "Speed 78: Cool winter halls with denser air."
+    ]
+  },
+  {
+    "id": "local-architecture",
+    "title": "Website Attachment & Architecture",
+    "category": "Downloads",
+    "readTime": "Static HTML",
+    "summary": "This entire multi-page badminton website runs with zero database using local JSON files, localStorage, and clean modular CSS/JS.",
+    "details": [
+      "14 real HTML pages compatible with GitHub Pages and static servers.",
+      "Client-side shopping cart, bookmarks, and demo registration stored locally.",
+      "No real payments or external server submissions are performed."
+    ]
+  }
+]

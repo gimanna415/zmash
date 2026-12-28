@@ -1,0 +1,135 @@
+[
+  {
+    "id": "online-footwork-challenge",
+    "title": "Online Footwork Challenge",
+    "category": "Challenge",
+    "date": "May 04, 2026",
+    "location": "Remote / Local Courts",
+    "image": "assets/images/badminton-sky-net.jpg",
+    "tilt": "-4deg",
+    "tags": ["Live Leaderboard", "Global Crew", "Weekly Badges"],
+    "summary": "Four-week shadow footwork and split-step consistency challenge connecting players across every time zone.",
+    "schedule": [
+      "08:00 — Weekly drill deck published",
+      "12:00 — Optional live mobility check-in",
+      "18:00 — Submit timed 6-corner shadow set",
+      "21:00 — Daily leaderboard refresh"
+    ],
+    "requirements": [
+      "Non-marking indoor court shoes",
+      "2m × 2m safe movement zone",
+      "Any racket for shadow swing balance"
+    ]
+  },
+  {
+    "id": "youth-badminton-camp",
+    "title": "Youth Badminton Camp — 20yo",
+    "category": "Camp",
+    "date": "May 18, 2026",
+    "location": "ZMASH Arena, Court 1–8",
+    "image": "assets/images/badminton-shoes-court.jpg",
+    "tilt": "-6deg",
+    "tags": ["Coach & Trainer", "Solid Community", "Team Jersey"],
+    "summary": "Full-day intensive camp for players under 20 focusing on grip transitions, defensive lifts, net touch, and tournament mindset.",
+    "schedule": [
+      "08:30 — Player check-in & jersey handout",
+      "09:15 — Dynamic warm-up & split-step mechanics",
+      "11:00 — Multi-shuttle attack & net control lab",
+      "14:00 — Friendly seeded match blocks",
+      "16:30 — Coach Q&A & awards circle"
+    ],
+    "requirements": [
+      "Ages 13 – 20 (all skill levels grouped)",
+      "Badminton racket & water bottle",
+      "Non-marking court shoes mandatory"
+    ]
+  },
+  {
+    "id": "multi-shuttle-speed-drill",
+    "title": "Multi-Shuttle Speed Drill",
+    "category": "Community",
+    "date": "Jun 02, 2026",
+    "location": "West Pavilion Indoor",
+    "image": "assets/images/clay-shuttlecocks.jpg",
+    "tilt": "-3deg",
+    "tags": ["Pro Feeders", "Timed Heats", "Grip & Shuttle Kit"],
+    "summary": "High-energy cardio session built around 30-second rapid multi-shuttle feeding sets to boost reaction speed and recovery.",
+    "schedule": [
+      "17:30 — Warm-up & shoulder activation",
+      "18:00 — Round 1: Mid-court flat drives",
+      "18:40 — Round 2: Front-to-back corner lunges",
+      "19:15 — Cool-down & recovery smoothie bar"
+    ],
+    "requirements": [
+      "Basic rally consistency recommended",
+      "Indoor athletic apparel & towel",
+      "Arrive 15 minutes early for court pairing"
+    ]
+  },
+  {
+    "id": "badminton-game-day",
+    "title": "Badminton x Game Day",
+    "category": "Tournament",
+    "date": "Jun 15, 2026",
+    "location": "Blue Court HQ",
+    "image": "assets/images/hero-badminton-court.jpg",
+    "tilt": "-5deg",
+    "tags": ["Doubles Brackets", "DJ & Lounge", "Line Judges"],
+    "summary": "Community knockout open doubles tournament pairing competitive BWF-spec matches with a courtside music lounge and gear demos.",
+    "schedule": [
+      "09:00 — Bracket check-in & warm-up",
+      "10:00 — Pool stage matches (21-point rally)",
+      "14:00 — Quarterfinals & Semifinals",
+      "16:30 — Championship Final & podium"
+    ],
+    "requirements": [
+      "Register solo (auto-paired) or with a partner",
+      "Tournament feather shuttles supplied on court",
+      "Valid photo ID at check-in desk"
+    ]
+  },
+  {
+    "id": "coach-meet-greet",
+    "title": "Pro Coach Meet & Greet",
+    "category": "Friendly Match",
+    "date": "Jun 29, 2026",
+    "location": "ZMASH Hall Atrium",
+    "image": "assets/images/green-badminton-court.jpg",
+    "tilt": "-4deg",
+    "tags": ["1-on-1 Q&A", "Racket Demo", "String Tension Check"],
+    "summary": "Open evening with ZMASH head coaches: try new carbon rackets, test custom string tensions, and play casual exhibition rallies.",
+    "schedule": [
+      "18:00 — Welcome & racket test wall opens",
+      "18:45 — Live exhibition doubles rally",
+      "19:30 — Individual string tension consults",
+      "20:15 — Open social courts until close"
+    ],
+    "requirements": [
+      "Open to members and first-time guests",
+      "Demo rackets provided free on-site",
+      "Bring your current racket for free inspection"
+    ]
+  },
+  {
+    "id": "autumn-open-cup",
+    "title": "Autumn Open Mixed Cup",
+    "category": "Tournament",
+    "date": "Jul 19, 2026",
+    "location": "ZMASH Arena, Main Hall",
+    "image": "assets/images/badminton-session-serve.jpg",
+    "tilt": "-5deg",
+    "tags": ["Mixed Doubles", "Prize Gear", "Live Scoring"],
+    "summary": "One-day mixed doubles cup celebrating fast attacking rallies, fair brackets across three skill tiers, and live courtside scoring.",
+    "schedule": [
+      "08:30 — Team registration & court draw",
+      "09:30 — Group stage matches across 8 courts",
+      "14:30 — Knockout brackets begin",
+      "17:30 — Finals & gear prize ceremony"
+    ],
+    "requirements": [
+      "Teams of 2 (Mixed Doubles format)",
+      "Skill divisions: Beginner / Club / Open",
+      "Non-marking indoor shoes required"
+    ]
+  }
+]

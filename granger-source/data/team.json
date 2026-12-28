@@ -1,0 +1,66 @@
+[
+  {
+    "id": "hendro-pratama",
+    "name": "Hendro Pratama",
+    "role": "Head Badminton Coach",
+    "category": "Coaches",
+    "location": "Jakarta, ID",
+    "experience": "14 Years Coaching",
+    "specialty": "Doubles Rotation & Net Control",
+    "image": "assets/images/green-badminton-court.jpg",
+    "bio": "Former national doubles specialist leading ZMASH’s tactical coaching curriculum, multi-shuttle pace design, and tournament preparation.",
+    "highlights": [
+      "Coached 30+ regional junior podium finishers",
+      "Certified BWF Level 3 performance coach",
+      "Specializes in deceptive serve and drive pressure"
+    ]
+  },
+  {
+    "id": "claire-dubois",
+    "name": "Claire Dubois",
+    "role": "Biomechanics Trainer",
+    "category": "Trainers",
+    "location": "Paris, France",
+    "experience": "9 Years Experience",
+    "specialty": "Jump-Smash Power & Injury Prevention",
+    "image": "assets/images/badminton-shoes-court.jpg",
+    "bio": "Sports scientist focused on shoulder torque safety, ankle stability for deep forecourt lunges, and explosive split-step plyometrics.",
+    "highlights": [
+      "MSc in Applied Sports Biomechanics",
+      "Lead designer of the ZeroSlip movement protocol",
+      "Tracks court deceleration & landing efficiency"
+    ]
+  },
+  {
+    "id": "mei-lin-zhou",
+    "name": "Mei-Lin Zhou",
+    "role": "Circuit Doubles Player",
+    "category": "Players",
+    "location": "San Diego, US",
+    "experience": "11 Years Competitive",
+    "specialty": "Front-Court Interception & Defense",
+    "image": "assets/images/badminton-session-serve.jpg",
+    "bio": "Active tour competitor and ZMASH ambassador hosting weekly open-court sparring evenings and junior mentorship clinics.",
+    "highlights": [
+      "2× Pacific Open Mixed Doubles Finalist",
+      "318 km/h verified match smash peak",
+      "Leads Friday community doubles nights"
+    ]
+  },
+  {
+    "id": "daniel-okafor",
+    "name": "Daniel Okafor",
+    "role": "Equipment Specialist",
+    "category": "Specialists",
+    "location": "London, UK",
+    "experience": "8 Years Stringing & R&D",
+    "specialty": "String Tension & Racket Balance",
+    "image": "assets/images/clay-shuttlecocks.jpg",
+    "bio": "Master racket technician testing carbon layups, string gauge durability, and shuttlecock speed matching for ZMASH players.",
+    "highlights": [
+      "Strung over 6,500 tournament rackets",
+      "Advises on humidity-adjusted shuttle speeds",
+      "Host of Pro Coach Meet & Greet demo walls"
+    ]
+  }
+]

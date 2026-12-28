@@ -1,0 +1,122 @@
+[
+  {
+    "id": "single-session",
+    "title": "Single Session — Private Coaching",
+    "shortTitle": "Single Session",
+    "level": "Beginner",
+    "format": "Individual",
+    "duration": "60 min",
+    "price": 99,
+    "venue": "ZMASH Arena, Court 2",
+    "members": "1.20k Enrolled",
+    "image": "assets/images/badminton-session-serve.jpg",
+    "summary": "One-on-one coaching tailored to grip fundamentals, clean overhead clears, low serves, and balanced court movement.",
+    "activities": [
+      "Video baseline grip & stance check",
+      "25-minute multi-shuttle clear & drop feeding",
+      "Split-step timing and recovery footwork",
+      "Low short-serve and flick-serve calibration",
+      "Post-session practice plan saved locally"
+    ]
+  },
+  {
+    "id": "doubles-partner",
+    "title": "Chemistry Doubles Partner",
+    "shortTitle": "Chemistry Doubles",
+    "level": "Intermediate",
+    "format": "Group",
+    "duration": "90 min",
+    "price": 65,
+    "venue": "Badminton Hall, Courts 1–4",
+    "members": "2.88k Membership",
+    "image": "assets/images/green-badminton-court.jpg",
+    "summary": "Tactical doubles rotations, front-court interception drills, and side-by-side defensive communication with matched partners.",
+    "activities": [
+      "Attacking front-and-back rotation drills",
+      "Fast flat-drive exchange intervals",
+      "Cross-court block and lift transitions",
+      "3 timed doubles match sets with coach review",
+      "Partner synergy score sheet"
+    ]
+  },
+  {
+    "id": "net-drop-lab",
+    "title": "Net Drop Control Lab",
+    "shortTitle": "Net Drop Lab",
+    "level": "Intermediate",
+    "format": "Group",
+    "duration": "75 min",
+    "price": 59,
+    "venue": "ZMASH Arena",
+    "members": "1.94k Membership",
+    "image": "assets/images/clay-shuttlecocks.jpg",
+    "summary": "Precision clinic focused on tumbling spinning net shots, deceptive holds, and quick net kills near the white tape.",
+    "activities": [
+      "Soft-hand shuttle absorption mechanics",
+      "Spinning hairline net shot repetition",
+      "Deceptive hold-and-flick progressions",
+      "Tight cross-net lunge recovery",
+      "Pressure point mini-games to 11"
+    ]
+  },
+  {
+    "id": "turquoise-league",
+    "title": "Turquoise Rally League",
+    "shortTitle": "Rally League",
+    "level": "Advanced",
+    "format": "Group",
+    "duration": "120 min",
+    "price": 79,
+    "venue": "Blue Court HQ",
+    "members": "3.40k Membership",
+    "image": "assets/images/hero-badminton-court.jpg",
+    "summary": "High-tempo weekly ranked rallies designed for competitive club players seeking sharp tournament rhythm and stamina.",
+    "activities": [
+      "15-minute dynamic badminton mobility warm-up",
+      "Match-speed serve-and-third-shot routines",
+      "Ranked round-robin bracket play (goose feathers)",
+      "Live shot selection & pacing debrief",
+      "Season ladder placement update"
+    ]
+  },
+  {
+    "id": "smash-power-pro",
+    "title": "Pro Jump-Smash Intensive",
+    "shortTitle": "Smash Intensive",
+    "level": "Professional",
+    "format": "Individual",
+    "duration": "90 min",
+    "price": 149,
+    "venue": "ZMASH Performance Lab",
+    "members": "640 Athletes",
+    "image": "assets/images/badminton-shoes-court.jpg",
+    "summary": "Biomechanical acceleration program combining pronation speed, core rotation, landing stability, and radar smash testing.",
+    "activities": [
+      "Radar peak smash speed baseline measurement",
+      "Scissor-kick & jump-smash air mechanics",
+      "Forearm pronation whip-speed drills",
+      "Defensive counter-smash recovery block",
+      "Custom string tension & racket balance audit"
+    ]
+  },
+  {
+    "id": "sport-package-pass",
+    "title": "All-Access Sport Package",
+    "shortTitle": "Sport Package",
+    "level": "Beginner",
+    "format": "Group",
+    "duration": "Monthly Pass",
+    "price": 179,
+    "venue": "All ZMASH Courts",
+    "members": "4.12k Members",
+    "image": "assets/images/badminton-sky-net.jpg",
+    "summary": "Flexible monthly membership bundling open-court reservations, weekly group clinics, feather shuttle tubes, and jersey perks.",
+    "activities": [
+      "8 indoor open-court sessions per month",
+      "2 coach-led group clinics included",
+      "2 tubes of ZMASH Flight Feather shuttles",
+      "Priority tournament registration window",
+      "Recovery nutrition & stretching guide"
+    ]
+  }
+]

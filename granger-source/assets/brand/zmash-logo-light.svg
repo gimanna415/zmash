@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="ZMASH Badminton Shuttlecock Logo">
+  <title>ZMASH</title>
+  <!-- Orbital speed swoosh -->
+  <path d="M22 93 C12 103 20 112 42 109 C66 105 97 86 111 63 C120 48 117 34 102 31 C111 36 112 47 104 60 C91 81 63 98 40 101 C25 103 20 98 27 90 Z" fill="#FFFFFF"/>
+  <!-- Shuttlecock angled diagonally up-right -->
+  <g transform="translate(61 62) rotate(44)">
+    <!-- Cork base -->
+    <path d="M-13 18 C-13 30 -7.5 36 0 36 C7.5 36 13 30 13 18 Z" fill="#FFFFFF"/>
+    <!-- Subtle red accent collar band -->
+    <path d="M-14.5 9.5 L14.5 9.5 L13.5 14.5 L-13.5 14.5 Z" fill="#FF4D2E"/>
+    <!-- 5 crisp fanned feather blades -->
+    <path d="M-11.5 6 L-27 -27 C-24.5 -32.5 -19 -34.5 -14 -33 L-5.5 6 Z" fill="#FFFFFF"/>
+    <path d="M-6.5 6 L-14.5 -36 C-11 -39.5 -6.5 -40.5 -3 -39.5 L-1 6 Z" fill="#FFFFFF"/>
+    <path d="M-2 6 L-2.5 -42 C0 -43.5 3.5 -43.5 6 -42 L3.5 6 Z" fill="#FFFFFF"/>
+    <path d="M3 6 L8.5 -39 C12.5 -38.5 16.5 -36 18.5 -32.5 L7.5 6 Z" fill="#FFFFFF"/>
+    <path d="M8 6 L19 -30 C23.5 -27.5 26.5 -23 27.5 -18.5 L12 6 Z" fill="#FFFFFF"/>
+  </g>
+</svg>

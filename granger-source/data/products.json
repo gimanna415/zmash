@@ -1,0 +1,254 @@
+[
+  {
+    "id": "aero-blade-pro",
+    "sku": "GRG-RKT-401",
+    "name": "Aero Blade Pro 4U",
+    "category": "Rackets",
+    "price": 189,
+    "stock": 14,
+    "featured": true,
+    "tag": "Flagship",
+    "image": "assets/images/green-badminton-court.jpg",
+    "summary": "Head-light matte carbon-fiber badminton racket built for lightning net defense and crisp drives.",
+    "specs": {
+      "SKU": "GRG-RKT-401",
+      "Weight": "83g (4U)",
+      "Balance": "Even / Head-Light",
+      "String Tension": "24 – 30 lbs",
+      "Shaft Flex": "Medium Stiff",
+      "Material": "High-Modulus Carbon"
+    },
+    "related": ["velocity-smash-x", "tour-feather-12", "match-jersey-pro"]
+  },
+  {
+    "id": "velocity-smash-x",
+    "sku": "GRG-RKT-302",
+    "name": "Velocity Smash X 3U",
+    "category": "Rackets",
+    "price": 215,
+    "stock": 9,
+    "featured": true,
+    "tag": "Power",
+    "image": "assets/images/badminton-shoes-court.jpg",
+    "summary": "Head-heavy attacking frame engineered to transfer full shoulder torque into steep jump smashes.",
+    "specs": {
+      "SKU": "GRG-RKT-302",
+      "Weight": "88g (3U)",
+      "Balance": "Head-Heavy",
+      "String Tension": "26 – 32 lbs",
+      "Shaft Flex": "Stiff",
+      "Material": "Aero Graphite Composite"
+    },
+    "related": ["aero-blade-pro", "tour-feather-12", "pro-grip-pack"]
+  },
+  {
+    "id": "carbon-rally-5u",
+    "sku": "GRG-RKT-505",
+    "name": "Carbon Rally Lite 5U",
+    "category": "Rackets",
+    "price": 154,
+    "stock": 18,
+    "featured": false,
+    "tag": "Agile",
+    "image": "assets/images/hero-badminton-court.jpg",
+    "summary": "Ultra-light 78g racket ideal for rapid front-court doubles interceptions and effortless wrist whips.",
+    "specs": {
+      "SKU": "GRG-RKT-505",
+      "Weight": "78g (5U)",
+      "Balance": "Head-Light",
+      "String Tension": "22 – 28 lbs",
+      "Shaft Flex": "Flexible",
+      "Material": "Toray Carbon Graphite"
+    },
+    "related": ["aero-blade-pro", "pro-grip-pack", "match-jersey-pro"]
+  },
+  {
+    "id": "tour-feather-12",
+    "sku": "GRG-SHT-077",
+    "name": "ZMASH Flight Feather (12)",
+    "category": "Shuttlecocks",
+    "price": 34,
+    "stock": 42,
+    "featured": true,
+    "tag": "Tournament",
+    "image": "assets/images/clay-shuttlecocks.jpg",
+    "summary": "Grade-A goose feather shuttlecocks matched with natural Portuguese cork for stable parabolic flight.",
+    "specs": {
+      "SKU": "GRG-SHT-077",
+      "Quantity": "12 Shuttles / Tube",
+      "Speed": "77 (Standard Indoor)",
+      "Feather Grade": "Select Goose A+",
+      "Cork Base": "100% Natural Cork",
+      "Flight Stability": "Tour Certified"
+    },
+    "related": ["outdoor-shuttle-6", "aero-blade-pro", "badminton-net-kit"]
+  },
+  {
+    "id": "speed-78-feather",
+    "sku": "GRG-SHT-078",
+    "name": "Cold-Hall Feather Tube (12)",
+    "category": "Shuttlecocks",
+    "price": 38,
+    "stock": 4,
+    "featured": false,
+    "tag": "Low Stock",
+    "image": "assets/images/clay-shuttlecocks.jpg",
+    "summary": "Speed 78 goose feather shuttlecocks tuned for cooler indoor halls and high-ceiling arenas.",
+    "specs": {
+      "SKU": "GRG-SHT-078",
+      "Quantity": "12 Shuttles / Tube",
+      "Speed": "78 (Cool / High Hall)",
+      "Feather Grade": "Select Goose A+",
+      "Cork Base": "3-Layer Natural Cork",
+      "Flight Stability": "Tour Certified"
+    },
+    "related": ["tour-feather-12", "outdoor-shuttle-6", "badminton-net-kit"]
+  },
+  {
+    "id": "outdoor-shuttle-6",
+    "sku": "GRG-SHT-106",
+    "name": "WindShield Outdoor (6)",
+    "category": "Shuttlecocks",
+    "price": 22,
+    "stock": 26,
+    "featured": false,
+    "tag": "All-Weather",
+    "image": "assets/images/badminton-sky-net.jpg",
+    "summary": "Weighted skirt shuttlecocks calibrated for outdoor park and rooftop rallies in light breeze.",
+    "specs": {
+      "SKU": "GRG-SHT-106",
+      "Quantity": "6 Shuttles / Tube",
+      "Skirt": "Reinforced Nylon",
+      "Weight": "5.8g Stabilized",
+      "Visibility": "High-Contrast White",
+      "Best Surface": "Outdoor Acrylic"
+    },
+    "related": ["tour-feather-12", "badminton-net-kit", "pro-grip-pack"]
+  },
+  {
+    "id": "match-jersey-pro",
+    "sku": "GRG-APP-201",
+    "name": "ZMASH Match Jersey",
+    "category": "Accessories",
+    "price": 68,
+    "stock": 22,
+    "featured": true,
+    "tag": "Game Jersey",
+    "image": "assets/images/badminton-session-serve.jpg",
+    "summary": "Featherweight sweat-wicking athletic jersey cut specifically for unrestricted overhead smash mobility.",
+    "specs": {
+      "SKU": "GRG-APP-201",
+      "Fabric": "145gsm Micro-Mesh",
+      "Fit": "Athletic Cut",
+      "Sizes": "XS – XXL",
+      "Breathability": "Laser-Cut Back Zone",
+      "Care": "Cold Wash / Quick Dry"
+    },
+    "related": ["court-grip-shoes", "pro-grip-pack", "aero-blade-pro"]
+  },
+  {
+    "id": "court-grip-shoes",
+    "sku": "GRG-EQP-810",
+    "name": "ZeroSlip Court Shoes",
+    "category": "Equipment",
+    "price": 128,
+    "stock": 11,
+    "featured": true,
+    "tag": "Footwork",
+    "image": "assets/images/badminton-shoes-court.jpg",
+    "summary": "Non-marking gum rubber outsole and lateral ankle cage designed for explosive split-steps and lunges.",
+    "specs": {
+      "SKU": "GRG-EQP-810",
+      "Outsole": "Natural Hex Gum Rubber",
+      "Cushioning": "Dual-Density Heel Gel",
+      "Upper": "Breathable Knit + Cage",
+      "Drop": "6mm Low Court Profile",
+      "Weight": "295g (EU 42)"
+    },
+    "related": ["match-jersey-pro", "pro-grip-pack", "velocity-smash-x"]
+  },
+  {
+    "id": "badminton-net-kit",
+    "sku": "GRG-EQP-610",
+    "name": "Pro Tension Court Net",
+    "category": "Equipment",
+    "price": 84,
+    "stock": 7,
+    "featured": false,
+    "tag": "Arena",
+    "image": "assets/images/badminton-sky-net.jpg",
+    "summary": "Braided tournament mesh with double-stitched white top tape and steel cable tensioner.",
+    "specs": {
+      "SKU": "GRG-EQP-610",
+      "Dimensions": "6.1m × 0.76m (BWF Spec)",
+      "Mesh Size": "18mm Braided Nylon",
+      "Top Tape": "PVC Reinforced White",
+      "Tension": "Braided Steel Cable",
+      "Setup": "Indoor / Outdoor"
+    },
+    "related": ["tour-feather-12", "outdoor-shuttle-6", "court-grip-shoes"]
+  },
+  {
+    "id": "tour-racket-bag",
+    "sku": "GRG-EQP-902",
+    "name": "Thermo 6-Racket Bag",
+    "category": "Equipment",
+    "price": 96,
+    "stock": 3,
+    "featured": false,
+    "tag": "Low Stock",
+    "image": "assets/images/green-badminton-court.jpg",
+    "summary": "Foil-lined thermal racket compartment plus ventilated shoe tunnel and shuttle tube sleeve.",
+    "specs": {
+      "SKU": "GRG-EQP-902",
+      "Capacity": "Up to 6 Rackets",
+      "Lining": "Thermal Foil Guard",
+      "Compartments": "3 Main + Shoe Tunnel",
+      "Shell": "Water-Repellent Ripstop",
+      "Carry": "Dual Backpack Straps"
+    },
+    "related": ["aero-blade-pro", "court-grip-shoes", "pro-grip-pack"]
+  },
+  {
+    "id": "pro-grip-pack",
+    "sku": "GRG-ACC-060",
+    "name": "Tacky Overgrip Pack (6)",
+    "category": "Accessories",
+    "price": 19,
+    "stock": 54,
+    "featured": true,
+    "tag": "Essentials",
+    "image": "assets/images/hero-badminton-court.jpg",
+    "summary": "Ultra-absorbent textured polyurethane overgrips that lock racket control during long three-set matches.",
+    "specs": {
+      "SKU": "GRG-ACC-060",
+      "Quantity": "6 Overgrips + Tape",
+      "Thickness": "0.60mm",
+      "Feel": "High-Tack Dry Touch",
+      "Colors": "Orange / Black / White",
+      "Length": "1100mm Each"
+    },
+    "related": ["aero-blade-pro", "velocity-smash-x", "match-jersey-pro"]
+  },
+  {
+    "id": "tour-string-66",
+    "sku": "GRG-ACC-066",
+    "name": "Repulsion String 0.66mm",
+    "category": "Accessories",
+    "price": 16,
+    "stock": 35,
+    "featured": false,
+    "tag": "Crisp Hit",
+    "image": "assets/images/badminton-session-serve.jpg",
+    "summary": "High-repulsion multifilament badminton string engineered for metallic sound and quick net touch.",
+    "specs": {
+      "SKU": "GRG-ACC-066",
+      "Gauge": "0.66mm",
+      "Length": "10m Single Set",
+      "Core": "High-Intensity Nylon",
+      "Feel": "Crisp / Medium-Hard",
+      "Recommended Tension": "24 – 30 lbs"
+    },
+    "related": ["aero-blade-pro", "velocity-smash-x", "pro-grip-pack"]
+  }
+]
