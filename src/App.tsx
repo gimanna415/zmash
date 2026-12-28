@@ -186,11 +186,23 @@ const parsePathToRoute = (raw: string): ParsedRoute => {
   return { path: cleanPath, segments, query: new URLSearchParams(queryPart) };
 };
 
+const APP_BASE = (import.meta.env.BASE_URL || '/').replace(/\/+$/, '');
+const withBase = (p: string): string => {
+  const clean = p.startsWith('/') ? p : `/${p}`;
+  return `${APP_BASE}${clean}`;
+};
+const stripBase = (pathname: string): string => {
+  if (!APP_BASE) return pathname || '/';
+  if (pathname === APP_BASE) return '/';
+  if (pathname.startsWith(`${APP_BASE}/`)) return pathname.slice(APP_BASE.length) || '/';
+  return pathname || '/';
+};
+
 const parseCurrentRoute = (): ParsedRoute => {
   if (window.location.hash.startsWith('#/')) {
     return parsePathToRoute(window.location.hash.slice(1));
   }
-  return parsePathToRoute(`${window.location.pathname}${window.location.search}`);
+  return parsePathToRoute(`${stripBase(window.location.pathname)}${window.location.search}`);
 };
 
 export default function App() {
@@ -289,9 +301,9 @@ export default function App() {
     }
     const currentFull = window.location.hash.startsWith('#/')
       ? window.location.hash.slice(1)
-      : `${window.location.pathname}${window.location.search}`;
+      : `${stripBase(window.location.pathname)}${window.location.search}`;
     if (currentFull !== clean || window.location.hash.startsWith('#/')) {
-      window.history.pushState(null, '', clean);
+      window.history.pushState(null, '', withBase(clean));
     }
     setRoute(parsePathToRoute(clean));
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -311,7 +323,7 @@ export default function App() {
       }
     } else {
       pendingScrollRef.current = sectionId;
-      window.history.pushState(null, '', '/');
+      window.history.pushState(null, '', withBase('/'));
       setRoute(parsePathToRoute('/'));
     }
   }, []);
@@ -320,9 +332,9 @@ export default function App() {
     const normalizeLegacyAdminUrl = () => {
       const raw = window.location.hash.startsWith('#/')
         ? window.location.hash.slice(1)
-        : window.location.pathname;
+        : stripBase(window.location.pathname);
       if (/^\/admin(\/|$|\?)/i.test(raw)) {
-        window.history.replaceState(null, '', '/');
+        window.history.replaceState(null, '', withBase('/'));
       }
     };
     normalizeLegacyAdminUrl();
@@ -980,7 +992,7 @@ export default function App() {
           >
             {overlay ? (
               <img
-                src="/brand/zmash-logo-light.svg"
+                src={withBase('/brand/zmash-logo-light.svg')}
                 alt=""
                 width={22}
                 height={22}
@@ -989,14 +1001,14 @@ export default function App() {
             ) : (
               <>
                 <img
-                  src="/brand/zmash-logo-dark.svg"
+                  src={withBase('/brand/zmash-logo-dark.svg')}
                   alt=""
                   width={22}
                   height={22}
                   className="w-[21px] h-[21px] object-contain shrink-0 md:hidden"
                 />
                 <img
-                  src="/brand/zmash-logo-light.svg"
+                  src={withBase('/brand/zmash-logo-light.svg')}
                   alt=""
                   width={22}
                   height={22}
@@ -2369,7 +2381,7 @@ export default function App() {
         <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap gap-2">
             <a
-              href="/zmash-production-deploy.zip"
+              href={withBase('/zmash-production-deploy.zip')}
               download="zmash-production-deploy.zip"
               className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#F3F4F8] dark:bg-white/10 hover:bg-[#FF4D0B] hover:text-white transition-colors text-[11px] font-medium"
             >

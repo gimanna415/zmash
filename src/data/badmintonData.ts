@@ -7,13 +7,20 @@ import testimonialsJson from '../../granger-source/data/testimonials.json';
 import activityJson from '../../granger-source/data/activity.json';
 import resourcesJson from '../../granger-source/data/resources.json';
 
+import heroCourtImg from '../assets/images/badminton_hero_court_1797862341466.jpg';
+import clayShuttlesImg from '../assets/images/badminton_clay_shuttles_1797862341871.jpg';
+import greenRacketImg from '../assets/images/badminton_green_racket_1797862343261.jpg';
+import skyNetImg from '../assets/images/badminton_sky_net_1797862346214.jpg';
+import shoesCourtImg from '../assets/images/badminton_shoes_court_1797862343136.jpg';
+import sessionServeImg from '../assets/images/badminton_session_serve_1797862345714.jpg';
+
 const ASSET_MAP: Record<string, string> = {
-  'assets/images/hero-badminton-court.jpg': '/src/assets/images/badminton_hero_court_1797862341466.jpg',
-  'assets/images/clay-shuttlecocks.jpg': '/src/assets/images/badminton_clay_shuttles_1797862341871.jpg',
-  'assets/images/green-badminton-court.jpg': '/src/assets/images/badminton_green_racket_1797862343261.jpg',
-  'assets/images/badminton-sky-net.jpg': '/src/assets/images/badminton_sky_net_1797862346214.jpg',
-  'assets/images/badminton-shoes-court.jpg': '/src/assets/images/badminton_shoes_court_1797862343136.jpg',
-  'assets/images/badminton-session-serve.jpg': '/src/assets/images/badminton_session_serve_1797862345714.jpg',
+  'assets/images/hero-badminton-court.jpg': heroCourtImg,
+  'assets/images/clay-shuttlecocks.jpg': clayShuttlesImg,
+  'assets/images/green-badminton-court.jpg': greenRacketImg,
+  'assets/images/badminton-sky-net.jpg': skyNetImg,
+  'assets/images/badminton-shoes-court.jpg': shoesCourtImg,
+  'assets/images/badminton-session-serve.jpg': sessionServeImg,
 };
 
 export const BUNDLED_IMAGE_OPTIONS = [
