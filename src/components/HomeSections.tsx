@@ -373,7 +373,7 @@ export function HomeTeamSection({ team }: HomeTeamSectionProps) {
                 src={m.image}
                 alt={m.name}
                 loading="lazy"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-top"
               />
               <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/95 text-[#050505] text-[10px] font-semibold">
                 {m.category}

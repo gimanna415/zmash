@@ -53,7 +53,7 @@ def nav_html(base: str, current: str) -> str:
     return f"""
       <div class="header-main">
         <div class="header-left">
-          <a href="{base}index.html" class="brand-logo" aria-label="ZMASH Home"><img src="{base}assets/brand/zmash-logo-light.svg" alt="" width="22" height="22" class="brand-mark brand-mark-light" /><img src="{base}assets/brand/zmash-logo-dark.svg" alt="" width="22" height="22" class="brand-mark brand-mark-dark" /><span>ZMASH</span></a>
+          <a href="{base}index.html" class="brand-logo" aria-label="ZMASH Home"><span class="brand-mark-wrap"><img src="{base}assets/brand/zmash-logo-light.svg" alt="" width="22" height="22" class="brand-mark brand-mark-light" /></span><span>ZMASH</span></a>
           <nav class="main-nav" aria-label="Primary navigation">{''.join(links)}</nav>
         </div>
         <div class="header-right">
@@ -145,10 +145,6 @@ def footer_html(base: str) -> str:
       </div>
       <div class="footer-wordmark-wrap" aria-hidden="true"><span class="footer-wordmark">ZMASH</span></div>
       <div class="footer-bottom-row">
-        <div class="chip-row compact">
-          <a href="{base}pages/resources.html#local-architecture" class="soft-chip subtle">Website Attachment</a>
-          <a href="{base}pages/resources.html" class="soft-chip subtle">Resources</a>
-        </div>
         <span class="copyright-note">©2026 All Right Reserved</span>
       </div>
     </footer>"""
@@ -408,7 +404,7 @@ def build_home() -> str:
         <div class="events-body">
           <div class="events-list" id="eventsList" role="list"></div>
           <a id="floatingEventLink" href="pages/event-detail.html?id=youth-badminton-camp" class="events-floating-photo" aria-label="Open highlighted event">
-            <img src="assets/images/badminton-shoes-court.jpg" alt="Badminton camp court preview" loading="lazy" />
+            <img src="assets/images/event-camp.jpg" alt="Badminton camp court preview" loading="lazy" />
           </a>
         </div>
       </div>

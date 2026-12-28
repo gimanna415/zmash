@@ -7,10 +7,8 @@ import {
   Bookmark,
   Calendar,
   Clock,
-  Download,
   Flame,
   Globe,
-  Info,
   Leaf,
   MapPin,
   Menu,
@@ -1000,13 +998,15 @@ export default function App() {
               />
             ) : (
               <>
-                <img
-                  src={withBase('/brand/zmash-logo-dark.svg')}
-                  alt=""
-                  width={22}
-                  height={22}
-                  className="w-[21px] h-[21px] object-contain shrink-0 md:hidden"
-                />
+                <span className="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-[#149EB8] shrink-0 md:hidden">
+                  <img
+                    src={withBase('/brand/zmash-logo-light.svg')}
+                    alt=""
+                    width={18}
+                    height={18}
+                    className="w-[18px] h-[18px] object-contain"
+                  />
+                </span>
                 <img
                   src={withBase('/brand/zmash-logo-light.svg')}
                   alt=""
@@ -1028,8 +1028,8 @@ export default function App() {
                   key={item.to}
                   type="button"
                   onClick={() => scrollToSection(item.sectionId)}
-                  className={`inline-flex items-center gap-1.5 whitespace-nowrap transition-opacity ${
-                    active ? 'opacity-100 underline underline-offset-4' : 'hover:opacity-75'
+                  className={`inline-flex items-center gap-1.5 whitespace-nowrap transition-opacity underline-offset-[6px] decoration-[1.5px] hover:underline focus-visible:underline ${
+                    active ? 'opacity-100 underline font-medium' : 'opacity-95 hover:opacity-100'
                   }`}
                 >
                   {item.label}
@@ -1113,38 +1113,62 @@ export default function App() {
       )}
 
       {mobileMenuOpen && (
-        <nav className="relative z-10 md:hidden my-2 p-4 rounded-2xl bg-[#052634]/95 text-white backdrop-blur-md flex flex-col gap-3 text-sm">
-          <button type="button" className="text-left" onClick={() => navigate('/')}>
+        <nav className="relative z-10 md:hidden my-2 p-4 rounded-2xl bg-[#052634]/95 text-white backdrop-blur-md flex flex-col items-start gap-3 text-sm">
+          <button
+            type="button"
+            className="text-left underline-offset-[5px] decoration-[1.5px] hover:underline focus-visible:underline"
+            onClick={() => navigate('/')}
+          >
             Home
           </button>
           {navItems.map((item) => (
             <button
               key={item.to}
               type="button"
-              className="text-left"
+              className="text-left underline-offset-[5px] decoration-[1.5px] hover:underline focus-visible:underline"
               onClick={() => scrollToSection(item.sectionId)}
             >
               {item.label}
             </button>
           ))}
-          <button type="button" className="text-left" onClick={() => navigate('/cart')}>
+          <button
+            type="button"
+            className="text-left underline-offset-[5px] decoration-[1.5px] hover:underline focus-visible:underline"
+            onClick={() => navigate('/cart')}
+          >
             Shopping Cart ({cartCount})
           </button>
-          <button type="button" className="text-left" onClick={() => navigate('/orders')}>
+          <button
+            type="button"
+            className="text-left underline-offset-[5px] decoration-[1.5px] hover:underline focus-visible:underline"
+            onClick={() => navigate('/orders')}
+          >
             My Orders
           </button>
-          <button type="button" className="text-left" onClick={() => navigate('/activity')}>
+          <button
+            type="button"
+            className="text-left underline-offset-[5px] decoration-[1.5px] hover:underline focus-visible:underline"
+            onClick={() => navigate('/activity')}
+          >
             Activity Tracker
           </button>
-          <button type="button" className="text-left" onClick={() => navigate('/resources')}>
+          <button
+            type="button"
+            className="text-left underline-offset-[5px] decoration-[1.5px] hover:underline focus-visible:underline"
+            onClick={() => navigate('/resources')}
+          >
             Resources &amp; Saved
           </button>
-          <button type="button" className="text-left" onClick={() => navigate('/contact')}>
+          <button
+            type="button"
+            className="text-left underline-offset-[5px] decoration-[1.5px] hover:underline focus-visible:underline"
+            onClick={() => navigate('/contact')}
+          >
             Contact
           </button>
           <button
             type="button"
-            className="text-left text-[#FF4D0B] font-medium"
+            className="text-left text-[#FF4D0B] font-medium underline-offset-[5px] decoration-[1.5px] hover:underline focus-visible:underline"
             onClick={() => {
               setMobileMenuOpen(false);
               setSearchOpen(true);
@@ -2362,41 +2386,23 @@ export default function App() {
           </div>
         </div>
 
-        <div className="mt-5 pt-3.5 border-t border-black/10 dark:border-white/10 flex items-center justify-between text-[10.5px] text-[#5A5F69] dark:text-neutral-400">
-          <button type="button" onClick={() => navigate('/resources')}>
+        <div className="mt-5 pt-3.5 border-t border-black/10 dark:border-white/10 flex flex-wrap items-center justify-between gap-x-4 gap-y-1.5 text-[10.5px] text-[#5A5F69] dark:text-neutral-400">
+          <button type="button" onClick={() => navigate('/resources')} className="hover:underline">
             Privacy Policy
           </button>
           <span>EST — 2026</span>
-          <button type="button" onClick={() => navigate('/resources')}>
+          <button type="button" onClick={() => navigate('/resources')} className="hover:underline">
             Terms &amp; Conditions
           </button>
         </div>
 
-        <div className="mt-5 py-2 overflow-visible text-center select-none" aria-hidden="true">
-          <span className="block font-display font-medium tracking-[-0.045em] leading-[1.02] text-[clamp(52px,20.5vw,280px)] text-[#050505]">
+        <div className="mt-5 py-2 overflow-hidden text-center select-none" aria-hidden="true">
+          <span className="block font-display font-medium tracking-[-0.045em] leading-[1.02] text-[clamp(44px,17.2vw,268px)] text-[#050505] dark:text-white max-w-full">
             ZMASH
           </span>
         </div>
 
-        <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
-          <div className="flex flex-wrap gap-2">
-            <a
-              href={withBase('/zmash-production-deploy.zip')}
-              download="zmash-production-deploy.zip"
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#F3F4F8] dark:bg-white/10 hover:bg-[#FF4D0B] hover:text-white transition-colors text-[11px] font-medium"
-            >
-              <Download className="w-3.5 h-3.5" />
-              Download ZIP (18 Pages)
-            </a>
-            <button
-              type="button"
-              onClick={() => navigate('/resources')}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#F3F4F8] dark:bg-white/10 hover:bg-black/10 dark:hover:bg-white/20 transition-colors text-[11px] font-medium"
-            >
-              <Info className="w-3.5 h-3.5" />
-              Saved &amp; Resources
-            </button>
-          </div>
+        <div className="mt-5 flex items-center justify-end">
           <span className="text-[11px] text-[#5A5F69] dark:text-neutral-400">
             ©2026 All Right Reserved
           </span>

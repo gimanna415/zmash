@@ -37,8 +37,8 @@
   .inner-header .utility-moon { color: #050505; }
   .inner-header .utility-sun { background: #050505; color: #FFFFFF; }
   .inner-header .mobile-nav { color: #FFFFFF; }
-  .inner-header .brand-mark-light { display: none; }
-  .inner-header .brand-mark-dark { display: block; }
+  .inner-header .brand-mark-wrap { width: 28px; height: 28px; border-radius: 8px; background: #149EB8; }
+  .inner-header .brand-mark-light { width: 18px; height: 18px; display: block; }
 }
 
 .main-nav a.is-current {
@@ -1026,6 +1026,11 @@ html.dark .btn-dark-link { background: #FFFFFF; color: #050505; }
 .home-team-card:hover {
   transform: translateY(-3px);
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+}
+.home-team-card img,
+body[data-page="team"] .catalog-media img,
+body[data-page="team-detail"] .detail-photo img {
+  object-position: center top;
 }
 
 .home-about-card {

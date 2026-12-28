@@ -13,6 +13,17 @@ import greenRacketImg from '../assets/images/badminton_green_racket_179786234326
 import skyNetImg from '../assets/images/badminton_sky_net_1797862346214.jpg';
 import shoesCourtImg from '../assets/images/badminton_shoes_court_1797862343136.jpg';
 import sessionServeImg from '../assets/images/badminton_session_serve_1797862345714.jpg';
+import coachHendroImg from '../assets/images/coach_hendro_pratama_1798470601766.jpg';
+import trainerClaireImg from '../assets/images/trainer_claire_dubois_1798470601841.jpg';
+import playerMeiLinImg from '../assets/images/player_mei_lin_zhou_1798470602611.jpg';
+import specialistDanielImg from '../assets/images/specialist_daniel_okafor_1798470603788.jpg';
+import gearRacketImg from '../assets/images/gear_carbon_racket_1798470642210.jpg';
+import gearShuttlesImg from '../assets/images/gear_feather_shuttles_1798470642093.jpg';
+import gearShoesImg from '../assets/images/gear_court_shoes_1798470642276.jpg';
+import gearBagImg from '../assets/images/gear_racket_bag_1798470644411.jpg';
+import gearJerseyImg from '../assets/images/gear_match_jersey_1798470688105.jpg';
+import gearGripImg from '../assets/images/gear_overgrip_pack_1798470687686.jpg';
+import eventCampImg from '../assets/images/event_badminton_camp_1798470690088.jpg';
 
 const ASSET_MAP: Record<string, string> = {
   'assets/images/hero-badminton-court.jpg': heroCourtImg,
@@ -21,14 +32,31 @@ const ASSET_MAP: Record<string, string> = {
   'assets/images/badminton-sky-net.jpg': skyNetImg,
   'assets/images/badminton-shoes-court.jpg': shoesCourtImg,
   'assets/images/badminton-session-serve.jpg': sessionServeImg,
+  'assets/images/coach-hendro.jpg': coachHendroImg,
+  'assets/images/trainer-claire.jpg': trainerClaireImg,
+  'assets/images/player-mei-lin.jpg': playerMeiLinImg,
+  'assets/images/specialist-daniel.jpg': specialistDanielImg,
+  'assets/images/gear-racket.jpg': gearRacketImg,
+  'assets/images/gear-shuttles.jpg': gearShuttlesImg,
+  'assets/images/gear-shoes.jpg': gearShoesImg,
+  'assets/images/gear-bag.jpg': gearBagImg,
+  'assets/images/gear-jersey.jpg': gearJerseyImg,
+  'assets/images/gear-grip.jpg': gearGripImg,
+  'assets/images/event-camp.jpg': eventCampImg,
 };
 
 export const BUNDLED_IMAGE_OPTIONS = [
+  { label: 'Carbon Racket', src: ASSET_MAP['assets/images/gear-racket.jpg'] },
+  { label: 'Feather Shuttles', src: ASSET_MAP['assets/images/gear-shuttles.jpg'] },
+  { label: 'Court Shoes', src: ASSET_MAP['assets/images/gear-shoes.jpg'] },
+  { label: 'Racket Bag', src: ASSET_MAP['assets/images/gear-bag.jpg'] },
+  { label: 'Match Jersey', src: ASSET_MAP['assets/images/gear-jersey.jpg'] },
+  { label: 'Overgrip Pack', src: ASSET_MAP['assets/images/gear-grip.jpg'] },
+  { label: 'Youth Camp', src: ASSET_MAP['assets/images/event-camp.jpg'] },
   { label: 'Turquoise Court', src: ASSET_MAP['assets/images/hero-badminton-court.jpg'] },
   { label: 'Clay Shuttles', src: ASSET_MAP['assets/images/clay-shuttlecocks.jpg'] },
   { label: 'Green Racket', src: ASSET_MAP['assets/images/green-badminton-court.jpg'] },
   { label: 'Sky Net', src: ASSET_MAP['assets/images/badminton-sky-net.jpg'] },
-  { label: 'Court Shoes', src: ASSET_MAP['assets/images/badminton-shoes-court.jpg'] },
   { label: 'Match Serve', src: ASSET_MAP['assets/images/badminton-session-serve.jpg'] },
 ];
 

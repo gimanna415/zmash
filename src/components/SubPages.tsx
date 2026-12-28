@@ -906,7 +906,7 @@ export const TeamView: React.FC<SharedProps> = ({ navigate }) => (
             className="bg-white dark:bg-[#1A1D24] rounded-[26px] overflow-hidden border border-black/8 dark:border-white/10 flex flex-col"
           >
             <div className="relative aspect-[4/3]">
-              <img src={m.image} alt={m.name} className="w-full h-full object-cover" />
+              <img src={m.image} alt={m.name} className="w-full h-full object-cover object-top" />
               <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white text-[#050505] text-[10px] font-semibold">
                 {m.category}
               </span>
@@ -953,7 +953,7 @@ export const TeamDetailView: React.FC<SharedProps & { id: string }> = ({ id, nav
         ) : (
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             <div className="lg:col-span-6 rounded-[30px] overflow-hidden aspect-[4/3.2]">
-              <img src={m.image} alt={m.name} className="w-full h-full object-cover" />
+              <img src={m.image} alt={m.name} className="w-full h-full object-cover object-top" />
             </div>
             <div className="lg:col-span-6 bg-white dark:bg-[#1A1D24] rounded-[30px] p-8 border border-black/8 dark:border-white/10">
               <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#149EB8]">
